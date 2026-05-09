@@ -1,0 +1,12 @@
+{% load static %}
+{% for i in a %}
+<link rel="stylesheet" href="{% static 'css/base.css' %}">
+<div class="card">
+<h3>{{ i.name }}</h3>
+<h3>{{ i.petname }}</h3>
+<p>{{ i.address }}</p>
+<p>{{ i.phonenumber }}</p>
+<p>{{ i.Email }}</p>
+</div>
+{% endfor %}
+

@@ -1,0 +1,97 @@
+ body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+             background: lightpink;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+        .services {
+            background:lightskyblue;
+            padding: 40px;
+            text-align: center;
+            color: white;
+        }
+
+        .service-box {
+            display: inline-block;
+            width: 200px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 15px;
+            background:lightblue;
+        }
+        .form-section {
+            padding: 40px;
+            background:lightskyblue;
+        }
+        .form-box {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #ff6f61;
+            outline: none;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            background: #28a745;
+            color: white;
+        }
+
+        .reset-btn {
+            background: #dc3545;
+            color: white;
+        }
+        .footer {
+            background-color: lightpink;
+            text-align: center;
+            padding: 20px;
+        }

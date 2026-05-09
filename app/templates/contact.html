@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% load static %}
+{% block body %}
+<html>
+<html>
+<head>
+    <title>Contact Us - Pet Care</title>
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+</head>
+
+<body background="{% static 'image/contact.jpg' %}">
+<section class="contact">
+    <h1>CONTACT US</h1>
+
+    <div class="contact-box">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <div class="info">
+            <p> PHONE   : 1234567890</p>
+            <p> EMAIL   : petcare@gmail.com</p>
+            <p> LOCATION: Chennai,India</p>
+        </div>
+    </div>
+</section>
+</body>
+</html>
+{% endblock %}

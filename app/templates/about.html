@@ -1,0 +1,73 @@
+{% extends 'base.html' %}{% load static %}
+{% block body %}
+<html>
+<head>
+    <title>Services - Pet Care</title>
+     <link rel="stylesheet" href="{% static 'css/service.css' %}">
+</head>
+
+<body>
+<section class="services">
+    <h1>Our Services</h1>
+
+    <div class="service-box">
+        <h3>Dog Care</h3>
+        <p>Complete care for dogs</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Cat Care</h3>
+        <p>Loving care for cats</p>
+    </div>
+
+    <div class="service-box">
+        <h3>Pet Training</h3>
+        <p>Professional training</p>
+    </div>
+
+    <div class="service-box">
+        <h3> Vet Service</h3>
+        <p>Health & medical care</p>
+    </div>
+</section>
+
+<section class="form-section">
+    <h2 style="text-align:center; color:whitesmoke;">BOOK A SERVICES</h2>
+
+    <div class="form-box">
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <select>
+                <option>Dog</option>
+                <option>Cat</option>
+                <option>Bird</option>
+                <option>Other</option>
+            </select>
+
+            <input type="text" placeholder="Pet Name">
+
+            <select>
+                <option>Dog Care</option>
+                <option>Cat Care</option>
+                <option>Pet Training</option>
+                <option>Vet Service</option>
+            </select>
+
+            <textarea placeholder="Address"></textarea>
+
+            <input type="tel" placeholder="Phone Number">
+            <input type="email" placeholder="Email">
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+
+        </form>
+    </div>
+</section>
+</body>
+</html>
+{% endblock %}

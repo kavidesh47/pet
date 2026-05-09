@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% load static %}
+{% block body %}
+<html>
+<html>
+<head>
+    <title>Pet Management</title>
+    <link rel="stylesheet" href="{% static 'css/pet.css' %}">
+</head>
+<body background="{% static 'image/footerimg.jpg' %}">
+<div class="container">
+    <h1>WELCOME TO PET CARES</h1>
+    <img src="{% static 'image/pet.jpeg' %}">
+    <p>
+        We provide pet grooming, training, health care, and boarding services 
+        for your lovely pets in our PET CARE (PAWS CARE)
+    </p>
+
+    <marquee>
+        🐾 "Caring for pets is not a duty, it's love in action." 🐾
+    </marquee>
+</div>
+
+<div class="services">
+    <div class="box">Dog Care</div>
+    <div class="box">Cat Care</div>
+    <div class="box">Pet Training</div>
+    <div class="box">Vet Service</div>
+</div>
+</body>
+</html>
+{% endblock %}
